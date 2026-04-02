@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+
+.container {
+  display: grid;
+  grid-template-columns: auto;
+  gap: 1px;
+  padding: 10px;
+}
+
+.ite{
+  background-color: rgb(225, 96, 96);
+  padding: 10px;
+  text-align: center;
+}
+
+.item2{
+  background-color: rgba(0, 191, 255, 0.466);
+  padding: 10px;
+  text-align: center;
+}
+
+.item{
+  background-color: rgb(168, 163, 163);
+  padding: 10px;
+  text-align: center;
+}
+
+.item5{
+  background-color: rgba(126, 222, 91, 0.466);
+  padding: 10px;
+  text-align: center;
+}
+
+.item6{
+  background-color: orange;
+  padding: 10px;
+  text-align: center;
+}
+
+</style>
+</head>
+
+<body>
+
+<h2>Simple CSS Grid Example</h2>
+
+<div class="container">
+
+<div class="ite">
+<h1>My Colorful Website</h1>
+</div>
+
+<div class="item2">
+<h2>Home | About | Gallery</h2>
+</div>
+
+<img src="data:image/png;base64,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"alt="Image" width="100%" height="300px">
+<div class="item">
+<img src=>
+</div>
+
+<div class="item5">
+<h1>Best Wishes</h1>
+</div>
+
+<div class="item6">
+<h1>Bye Bye !</h1>
+</div>
+
+</div>
+
+</body>
+</html>
